@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "HARSHVARDHAN'S_PRO")(type "KiCad")(uri "${KIPRJMOD}/MCU dataloggerwith build-in 512K EEPROM and clock-backups/HARSHVARDHAN'S_PRO.kicad_sym")(options "")(descr ""))
+)
